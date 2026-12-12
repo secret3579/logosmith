@@ -10,7 +10,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Logosmith: AI Logo Maker · last updated 7 December 2026</p>
+  <p class="muted">Logosmith: AI Logo Maker · last updated 12 December 2026 (now covers the Android app too)</p>
   <div class="rule" aria-hidden="true"></div>
 
   <div class="card">
@@ -20,7 +20,7 @@
   <h2>What stays on your device</h2>
   <ul>
     <li>Your business name, tagline and every logo you make or edit. They are saved in the app’s own storage on your
-      device (and in your device backup, if you use one). We cannot see them.</li>
+      device (and in your iCloud or Google backup, if you use one). We cannot see them.</li>
     <li>Files you export go only where you save or send them.</li>
   </ul>
 
@@ -30,18 +30,25 @@
       which asks an image model (FLUX.2 [klein] 4B on Cloudflare Workers AI) for four symbols and returns them. Your
       business name is never sent. We do not keep these requests.</li>
     <li><strong>A random install ID:</strong> the first time you make logos, the app registers with our server using
-      Apple’s App Attest (it proves the request comes from the real app). The server gives this install a random ID
-      and counts how many sets of logos it has made, so free tries and plan limits work. The ID is not your name,
-      email or Apple Account.</li>
-    <li><strong>Purchases:</strong> payments are made through Apple. RevenueCat, our purchase service, records which
-      plan was bought under the random install ID, so our server can lift your AI limit. We never receive your name,
-      payment details or Apple Account.</li>
+      Apple’s App Attest on iPhone and iPad, or Google Play Integrity on Android (both prove the request comes from the
+      real app). The server gives this install a random ID and counts how many sets of logos it has made, so free tries
+      and plan limits work. The ID is not your name, email, Apple Account or Google account.</li>
+    <li><strong>On Android, keeping that ID:</strong> the app stores the random install ID in Google’s Block Store, so
+      reinstalling on the same Google account keeps the same ID and your plan. Nothing else is stored there.</li>
+    <li><strong>When you report a logo:</strong> if you use Report This Logo and tap Send Report, the reason you chose,
+      what you wrote, the logo’s random ID, what you sell and the feel, and the AI-drawn symbol on its own (without your
+      business name or tagline) are sent to our server with the random install ID and app version. We keep reports so we
+      can review them and act on symbols that break our rules, and delete them within 12 months.</li>
+    <li><strong>Purchases:</strong> payments are made through Apple (iPhone, iPad) or Google Play (Android).
+      RevenueCat, our purchase service, records which plan was bought under the random install ID, so our server can
+      lift your AI limit. We never receive your name, payment details, Apple Account or Google account.</li>
   </ul>
 
   <h2>What we do not do</h2>
   <ul>
     <li>No advertising, analytics or crash-reporting tools, and no tracking across apps or websites.</li>
-    <li>We do not sell or share data. The services above (Cloudflare and RevenueCat) process it only to run the app.</li>
+    <li>We do not sell or share data. The services above (Cloudflare, RevenueCat, and Google Play
+      Integrity on Android) process it only to run the app. The Android app does not use the advertising ID.</li>
   </ul>
 
   <h2>Keeping and deleting data</h2>
@@ -56,7 +63,7 @@
   <p>Questions about privacy: <a href="mailto:thaihuy15091992@gmail.com?subject=Logosmith%20privacy">thaihuy15091992@gmail.com</a>.
     We will tell you here if this policy changes.</p>
 
-  <nav><a href="support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></nav>
+  <nav><a href="support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a> · <a href="terms.html">Terms of Use (Android)</a></nav>
 </main>
 </body>
 </html>
