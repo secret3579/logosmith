@@ -33,8 +33,11 @@
       Apple’s App Attest on iPhone and iPad, or Google Play Integrity on Android (both prove the request comes from the
       real app). The server gives this install a random ID and counts how many sets of logos it has made, so free tries
       and plan limits work. The ID is not your name, email, Apple Account or Google account.</li>
-    <li><strong>On Android, keeping that ID:</strong> the app stores the random install ID in Google’s Block Store, so
-      reinstalling on the same Google account keeps the same ID and your plan. Nothing else is stored there.</li>
+    <li><strong>On Android, keeping that ID:</strong> the app stores two things in Google’s Block Store: the random
+      install ID and the random key the app uses with it to sign in to our server (our server keeps only a one-way hash
+      of that key). Block Store keeps them in your Google account, backed up by Google (end-to-end encrypted when your
+      phone has a screen lock), so reinstalling on the same Google account can keep the same ID, free tries and plan.
+      If Block Store is not available, the app registers again as a new install. Nothing else is stored there.</li>
     <li><strong>When you report a logo:</strong> if you use Report This Logo and tap Send Report, the reason you chose,
       what you wrote, the logo’s random ID, what you sell and the feel, and the AI-drawn symbol on its own (without your
       business name or tagline) are sent to our server with the random install ID and app version. We keep reports so we
