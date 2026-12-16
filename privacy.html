@@ -10,7 +10,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Logosmith: AI Logo Maker · last updated 14 December 2026</p>
+  <p class="muted">Logosmith: AI Logo Maker · last updated 16 December 2026</p>
   <div class="rule" aria-hidden="true"></div>
 
   <div class="card">
@@ -48,6 +48,18 @@
       RevenueCat also works out your approximate country from your network address (for prices and taxes) and uses the
       purchase records for its sales reports to us (plans, renewals, revenue). It does not collect your precise location,
       contacts, crash logs or the advertising ID.</li>
+    <li><strong>Usage counts and crash reports (iPhone and iPad, from version 1.2):</strong> unless you turn off
+      Settings › Share Usage Data, the app sends Google’s Firebase (Google Analytics for Firebase and Crashlytics)
+      anonymous counts of how the app is used and reports of crashes, so we can see what works and fix problems.
+      The counts are things like which screens open, whether a set of logos was made or failed (offline, server error,
+      out of tries), which file kind was exported, whether the paywall opened and whether a purchase or restore
+      succeeded, plus whether you have Pro and whether the app came from TestFlight or the App Store. They never include
+      your business name, tagline, symbol idea, what you sell, the style or colors you picked, your logos, file names or
+      prices. A crash report has the app version, device model, iOS version and where in the app’s code the crash
+      happened. Firebase uses a random installation ID (not your name, email, Apple Account or the advertising ID) and
+      works out your approximate region from your network address. The app does not use the advertising identifier,
+      the identifier for vendor in Analytics, ad signals or App Tracking Transparency. Analytics data is kept for
+      2 months.</li>
     <li><strong>Google Play on Android:</strong> Google Play Billing and Play Integrity, part of Google Play, send
       Google what they need to run purchases and to check that the app and the device are genuine (the app’s package,
       version and signing certificate, a device attestation, and the libraries’ own diagnostics), under Google’s terms.
@@ -57,16 +69,26 @@
 
   <h2>What we do not do</h2>
   <ul>
-    <li>No advertising, analytics or crash-reporting tools of our own, and no tracking across apps or websites.
-      The only reports we get are RevenueCat’s purchase reports described above.</li>
-    <li>We do not sell or share data. The services above (Cloudflare, RevenueCat, and Google Play
-      Integrity on Android) process it only to run the app. The Android app does not use the advertising ID.</li>
+    <li>No advertising and no tracking across apps or websites. The only reports we get are RevenueCat’s purchase
+      reports and, on iPhone and iPad, the Firebase usage counts and crash reports described above. The Android app
+      has no analytics or crash-reporting tools.</li>
+    <li>We do not sell or share data. The services above (Cloudflare, RevenueCat, Google Firebase on iPhone and iPad,
+      and Google Play Integrity on Android) process it only to run and improve the app. No app uses the advertising ID.</li>
   </ul>
 
   <h2>Keeping and deleting data</h2>
   <p>Delete a logo in My Logos, or delete the app, to remove your logos from the device. The install ID, its counters
-    and its purchase record are kept while the plan is useful to you. To have them deleted, email us from the app
-    (Settings › Contact support) and include the words “delete my data”; we will remove them within 30 days.</p>
+    and its purchase record are kept while the plan is useful to you. Firebase usage counts are kept for 2 months.</p>
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>Usage counts and crash reports:</strong> turn off Settings › Share Usage Data. The app stops sending
+      them at once, deletes crash reports not yet sent and forgets its Firebase analytics ID; if you turn it on again,
+      a new, unconnected ID starts. What was already sent is deleted after 2 months.</li>
+    <li><strong>Everything else we hold:</strong> email us from the app (Settings › Contact Support) with the words
+      “delete my data”. We will delete the install ID, its counters, its purchase record at RevenueCat, any reports you
+      sent, within 30 days. Firebase data carries no name or account, so we cannot find it by your email: use the
+      switch above.</li>
+  </ul>
 
   <h2>Children</h2>
   <p>Logosmith is a tool for businesses and is not directed at children.</p>
